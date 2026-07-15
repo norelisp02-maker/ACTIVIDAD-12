@@ -1,0 +1,9 @@
+El usuario ingresa a la plataforma e inicia sesión o crea una cuenta.
+2. El sistema verifica la identidad del usuario para permitir el acceso.
+3. El usuario crea una nueva petición diligenciando el formulario con el título, la descripción y la categoría.
+4. La petición se guarda en la base de datos.
+5. El sistema publica la petición para que otros ciudadanos puedan verla.
+6. Los usuarios pueden apoyar la petición haciendo clic en el botón "Apoyar".
+7. El sistema registra cada apoyo y actualiza automáticamente el contador.
+8. Los ciudadanos pueden consultar todas las peticiones disponibles y su número de apoyos.
+9. Los administradores supervisan el contenido para garantizar el buen uso de la plataforma y proteger la información de los usuarios.
